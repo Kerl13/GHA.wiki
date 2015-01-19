@@ -1,6 +1,8 @@
 GitHub
 ------
 
+See GitHub's official [About Webhooks](https://help.github.com/articles/about-webhooks/) page.
+
 On your repository, click on `Settings`, then `Webhooks & Services`.
 
 Select `Add webhook`, give your password if asked.
